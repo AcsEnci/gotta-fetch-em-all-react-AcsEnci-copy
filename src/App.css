@@ -1,0 +1,99 @@
+#myPokemons {
+  width: 100%;
+  padding: 20px;
+  position: relative;
+  z-index: 10;
+  margin-bottom: 20px;
+}
+
+#myPokemons .pokemon-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+  gap: 10px;
+  max-height: 150px;
+  overflow-y: auto;
+  padding-right: 10px;
+}
+
+#pokeButton {
+  width: 100px;
+  height: 100px;
+  padding: 0;
+  background-color: #242424;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#pokeButton img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: cover;
+}
+
+#pokeButton:hover {
+  background-color: #678ee7f8;
+}
+
+
+#locations .location-container {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  padding-left: 1px;
+  margin-left: 2em;
+}
+
+#locations {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 10px;
+}
+
+.background-container {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 50vw;
+  height: 90vh;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.location-button {
+  margin-bottom: 5px;
+  margin-left: 5px;
+}
+
+#pokemon {
+  position: relative;
+  left: 20em;
+  top: 10em;
+ 
+}
+
+#fightPokemon {
+  position: relative;
+  right: 15em;
+  top: 5em;
+ 
+}
+
+.fight-result h3 {
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; /* Példa: Arial betűtípus */
+  font-size: 24px; /* Betűméret módosítása */
+  font-weight: bold; /* Betűstílus módosítása, pl. félkövér */
+  color: #0d0c42; /* Betűszín módosítása */
+  text-shadow: 10px 10px 10px rgba(0, 0, 0, 1);
+}
